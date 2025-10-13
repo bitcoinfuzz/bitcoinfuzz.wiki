@@ -11,3 +11,6 @@
    1. The target has been added to the **CI/CD workflow**.
    2. The target has been added to the **Docker**.
    3. We should run it for at least 1 hour to check any memory issue.
+
+2. When a PR touches our CI, we should check:
+   1. The change is also done on corpora's CI (if needed).
