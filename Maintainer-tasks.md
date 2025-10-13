@@ -1,4 +1,4 @@
-**The goal is this page is track tasks related to the maintaince of this project.** 
+**The goal is this page is track tasks related to the maintenance of this project.** 
 
 ## Recurring tasks
 
