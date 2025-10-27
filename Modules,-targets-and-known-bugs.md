@@ -1,6 +1,8 @@
 The goal of this page is to track our targets and which ones are expected to crash since there are yet known bugs.
 
-| Target | Modules | Known bugs |
-|---|---|---|
-| miniscript_parse | Bitcoin Core, rust-miniscript, embit | X,Y,Z |
-|  |  |  |
+| Target              | Modules                              | Known bugs                                                  |
+| ------------------- | ------------------------------------ | ----------------------------------------------------------- |
+| miniscript_parse    | Bitcoin Core, rust-miniscript, embit | X,Y,Z                                                       |
+| deserialize_invoice | ldk                                  | https://github.com/bitcoinfuzz/bitcoinfuzz/pull/233         |
+| deserialize_offer   | core lightning                       | https://github.com/lightning/bolts/pull/1279                |
+| deserialize_offer   | ldk                                  | https://github.com/lightningdevkit/rust-lightning/pull/3814 |
