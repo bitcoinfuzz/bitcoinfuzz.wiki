@@ -2,7 +2,7 @@ The goal of this page is to track our targets and which ones are expected to cra
 
 | Target                      | Modules                              | Known bugs                                                  |
 | --------------------------- | ------------------------------------ | ----------------------------------------------------------- |
-| miniscript_parse            | Bitcoin Core, rust-miniscript, embit | X,Y,Z                                                       |
+| miniscript_parse            | NBitcoin                             | https://github.com/MetacoSA/NBitcoin/issues/1283                                                 |
 | deserialize_invoice         | ldk                                  | https://github.com/bitcoinfuzz/bitcoinfuzz/pull/233         |
 | deserialize_offer           | core lightning                       | https://github.com/lightning/bolts/pull/1279                |
 | deserialize_offer           | ldk                                  | https://github.com/lightningdevkit/rust-lightning/pull/3814 |
