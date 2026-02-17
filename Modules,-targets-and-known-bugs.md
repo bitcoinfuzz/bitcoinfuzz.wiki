@@ -8,5 +8,6 @@ The goal of this page is to track our targets and which ones are expected to cra
 | miniscript_parse            | tinyminiscript | https://github.com/denmeh/tinyminiscript/issues/54
 | deserialize_invoice         | LDK            | https://github.com/bitcoinfuzz/bitcoinfuzz/pull/233         |
 | deserialize_offer           | LDK            | https://github.com/lightningdevkit/rust-lightning/pull/3814 |
+| parse_p2p_lightning_message | LND            | https://github.com/lightningnetwork/lnd/issues/10311        |
 | deserialize_invoice         | core lightning | https://github.com/lightning/bolts/issues/1260              |
 | deserialize_offer           | core lightning | https://github.com/lightning/bolts/issues/1260              |
